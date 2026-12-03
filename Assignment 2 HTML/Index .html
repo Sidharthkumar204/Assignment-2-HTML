@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sidharth Kumar | My Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <h1>SIDHARTH KUMAR</h1>
+    <nav class="site-nav" aria-label="Primary Navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container">
+
+    <section id="about" class="portfolio-section about-section">
+      <h2>About Me</h2>
+      <img src="sid.jpg" />
+      <p class="about-text">Hello! My name is Sidharth Kumar. I am learning web development and this is my first portfolio website.</p>
+    </section>
+
+    <hr class="section-divider">
+
+    <section id="skills" class="portfolio-section skills-section">
+      <h2>My Skills</h2>
+      <table class="skills-table">
+        <thead>
+          <tr>
+            <th scope="col">Skill</th>
+            <th scope="col">Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <td>CSS</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>Learning</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr class="section-divider">
+
+    <section id="projects" class="portfolio-section projects-section">
+      <h2>My Projects</h2>
+      <div class="projects-list">
+        <article class="project-card">
+          <h3>Project 1</h3>
+          <p>A simple HTML &amp; CSS webpage.</p>
+        </article>
+        <article class="project-card">
+          <h3>Project 2</h3>
+          <p>Another awesome mini project.</p>
+        </article>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <section id="contact" class="portfolio-section contact-section">
+      <h2>Contact Me</h2>
+      <form action="#" method="post" class="contact-form">
+        <div class="form-row">
+          <label for="name">Name:</label>
+          <div class="input-cell">
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="email">Email:</label>
+          <div class="input-cell">
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="message">Message:</label>
+          <div class="input-cell">
+            <textarea id="message" name="message" rows="3" placeholder="write your message" required></textarea>
+          </div>
+        </div>
+        <div class="form-submit-row">
+          <button type="submit" class="btn-primary">Send</button>
+        </div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Sidharth Kumar. All rights reserved.</p>
+  </footer>
+
+  <a href="#top" class="back-to-top" aria-label="Back to Top">&uarr; Back to Top</a>
+
+</body>
+</html>
